@@ -208,8 +208,8 @@
   dialog.setAttribute("aria-labelledby", "bread-title");
   dialog.innerHTML = `
     <div class="bread-progress" aria-hidden="true"><i></i><i></i></div>
-    <h2 id="bread-title">How often do you want it?</h2>
-    <p class="bread-summary">One tap. You can change it anytime.</p>
+    <h2 id="bread-title">Get a free Bible verse by email</h2>
+    <p class="bread-summary">Daily Bread from Adam Redeemed. How often do you want it?</p>
     <div class="bread-picks">
       <button class="bread-pick" type="button" value="daily">Every morning + Sunday<small>A verse Mon–Sat, the weekly email Sunday</small></button>
       <button class="bread-pick" type="button" value="sundays">Sundays only<small>Just the weekly email</small></button>
@@ -239,8 +239,8 @@
   function show(next) {
     step = next;
     dialog.dataset.step = next;
-    title.textContent = next === 1 ? "How often do you want it?" : "Where should it go?";
-    summary.textContent = next === 1 ? "One tap. You can change it anytime." : "Enter your email to get Daily Bread.";
+    title.textContent = next === 1 ? "Get a free Bible verse by email" : "Where should we send your verse?";
+    summary.textContent = next === 1 ? "Daily Bread from Adam Redeemed. How often do you want it?" : "Enter your email to get Daily Bread.";
     title.classList.toggle("bread-trap", next >= 3);
     summary.hidden = next >= 3;
     picks.hidden = next !== 1;
