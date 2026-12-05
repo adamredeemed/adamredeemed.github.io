@@ -172,7 +172,7 @@
       <div class="bread-fields">
         <input aria-label="Your email" type="email" autocomplete="email" maxlength="254" placeholder="Your email" required>
         <input class="bread-trap" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <button class="bread-cta">Send me tomorrow's verse</button>
+        <button class="bread-cta">Send my first verse</button>
       </div>
       <p class="bread-error" role="alert"></p>
       <p class="bread-muted">No spam. One tap to leave anytime.</p>
@@ -208,8 +208,8 @@
   dialog.setAttribute("aria-labelledby", "bread-title");
   dialog.innerHTML = `
     <div class="bread-progress" aria-hidden="true"><i></i><i></i></div>
-    <h2 id="bread-title">Get a free Bible verse by email</h2>
-    <p class="bread-summary">Daily Bread from Adam Redeemed. How often do you want it?</p>
+    <h2 id="bread-title">Start your morning with a verse that hits home</h2>
+    <p class="bread-summary">Free from Adam Redeemed. One short verse in your inbox. How often?</p>
     <div class="bread-picks">
       <button class="bread-pick" type="button" value="daily">Every morning + Sunday<small>A verse Mon–Sat, the weekly email Sunday</small></button>
       <button class="bread-pick" type="button" value="sundays">Sundays only<small>Just the weekly email</small></button>
@@ -219,7 +219,7 @@
       <input id="bread-email" type="email" autocomplete="email" maxlength="254" placeholder="you@email.com" required>
       <input class="bread-trap" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
       <p class="bread-error" role="alert"></p>
-      <button class="bread-cta">Send me tomorrow's verse</button>
+      <button class="bread-cta">Send my first verse</button>
       <p class="bread-muted">No spam. One tap to leave anytime.</p>
     </form>
     <button class="bread-dismiss" type="button">No thanks</button>`;
@@ -239,8 +239,8 @@
   function show(next) {
     step = next;
     dialog.dataset.step = next;
-    title.textContent = next === 1 ? "Get a free Bible verse by email" : "Where should we send your verse?";
-    summary.textContent = next === 1 ? "Daily Bread from Adam Redeemed. How often do you want it?" : "Enter your email to get Daily Bread.";
+    title.textContent = next === 1 ? "Start your morning with a verse that hits home" : "Where should we send your verse?";
+    summary.textContent = next === 1 ? "Free from Adam Redeemed. One short verse in your inbox. How often?" : "Enter your email to get Daily Bread.";
     title.classList.toggle("bread-trap", next >= 3);
     summary.hidden = next >= 3;
     picks.hidden = next !== 1;
