@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get in touch | Adam Redeemed</title>
+<meta name="description" content="Ask a question about Jesus, share a prayer request with Adam, or tell us about your story.">
+<link rel="canonical" href="https://www.adamredeemed.com/contact/">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/cover-512.jpg">
+<meta name="theme-color" content="#0b1020"><meta name="color-scheme" content="dark light">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap">
+<style>:root { --bg: #0b1020; --bg2: #111832; --card: #141c38; --fg: #eef2ff; --mut: #a3acc9; --line: #232c4d;
+    --blue: #2f6bff; --blue2: #5b8cff; --orange: #ff6a2b; --accent: var(--blue2);
+    --display: Anton, Impact, "Arial Narrow", sans-serif; --sans: "DM Sans", system-ui, -apple-system, sans-serif; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.65 var(--sans); -webkit-font-smoothing: antialiased; }
+  main { max-width: 720px; margin: 0 auto; padding: 32px max(20px, env(safe-area-inset-left, 0px)) 64px; }
+  h1 { font: 400 clamp(38px, 7vw, 56px)/1.02 var(--display); letter-spacing: .01em; text-transform: uppercase; margin: 10px 0 16px; text-wrap: balance; }
+  h2 { font: 400 26px/1.1 var(--display); letter-spacing: .02em; text-transform: uppercase; margin: 40px 0 10px; }
+  p { margin: 0 0 14px; } a { color: var(--accent); text-underline-offset: 3px; } a:hover { color: #fff; }
+  :focus-visible { outline: 2px solid var(--orange); outline-offset: 3px; }
+  .mut { color: var(--mut); font-size: 15px; }
+  .answer { font-size: 19px; background: var(--card); border-left: 4px solid var(--orange); padding: 16px 18px; border-radius: 0 12px 12px 0; }
+  .video { position: relative; aspect-ratio: 16/9; margin: 22px 0 8px; background: #000; border-radius: 14px; overflow: hidden; box-shadow: 0 20px 50px -20px rgba(47,107,255,.6); }
+  .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  details { border-top: 1px solid var(--line); padding: 14px 0; } summary { cursor: pointer; font-weight: 700; }
+  .t { color: var(--mut); font-variant-numeric: tabular-nums; margin-right: 6px; }
+  .nav { position: sticky; top: 0; z-index: 5; background: rgba(11,16,32,.86); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+  .nav-in { max-width: 1080px; margin: 0 auto; padding: 12px max(20px, env(safe-area-inset-left, 0px)); display: flex; align-items: center; gap: 18px; }
+  .logo { font: 400 22px/1 var(--display); letter-spacing: .03em; color: #fff; text-decoration: none; margin-right: auto; text-transform: uppercase; white-space: nowrap; }
+  .logo b { color: var(--blue2); font-weight: 400; }
+  .nav a.l { color: var(--mut); text-decoration: none; font-weight: 500; font-size: 15px; } .nav a.l:hover { color: #fff; }
+  .btn { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 18px; border-radius: 999px; font-weight: 700; font-size: 15px; text-decoration: none;
+    background: var(--card); color: #fff; border: 1px solid var(--line); transition: transform .2s, background .2s; }
+  .btn:hover { transform: translateY(-1px); background: #1b2550; color: #fff; } .btn.primary { background: var(--blue); border-color: var(--blue); }
+  .btn.primary:hover { background: #4a7dff; }
+  footer.site { border-top: 1px solid var(--line); margin-top: 56px; padding: 28px max(20px, env(safe-area-inset-left, 0px)) 40px; color: var(--mut); font-size: 15px; }
+  footer.site .in { max-width: 1080px; margin: 0 auto; display: grid; gap: 10px; }
+  footer.site a { color: var(--mut); } footer.site a:hover { color: #fff; }
+  @media (max-width: 560px) { .nav a.l.hide-s, .nav .nav-watch { display: none; } .nav-in { gap: 12px; flex-wrap: wrap; } }
+  @media (prefers-reduced-motion: reduce) { .btn { transition: none; } .btn:hover { transform: none; } }</style>
+<link rel="stylesheet" href="/assets/contact.css">
+<script type="module" src="/assets/contact.mjs"></script>
+</head>
+<body class="contact-page">
+<a class="contact-skip" href="#main">Skip to contact</a>
+<header class="nav"><div class="nav-in"><a class="logo" href="/">Adam <b>Redeemed</b></a><a class="l hide-s" href="/#episodes">Episodes</a><a class="l" href="/questions/">Questions</a><a class="l" href="/contact/" aria-current="page">Contact</a><a class="l hide-s" href="/#about">About</a><a class="l hide-s" href="/#members">Join</a><a class="btn primary nav-watch" href="https://www.youtube.com/@adamredeemed" style="min-height:38px">Watch</a><a class="l bread-nav" href="/?form=now" data-bread="nav">Get the daily verse</a></div></header>
+<main id="main" class="contact-main">
+  <div class="contact-shell" id="chooser" data-counter="https://ministry-signup.ditor.workers.dev/form-event">
+    <div class="contact-bar" hidden>
+      <span id="step-label"></span><progress id="step-progress" aria-labelledby="step-label"></progress>
+      <button type="button" id="back" hidden>← Back</button>
+    </div>
+    <section id="crisis" hidden aria-label="Crisis support"><strong>If you are in crisis, call or text 988</strong> (US).
+      <a href="tel:988">Call 988</a> <a href="sms:988">Text 988</a>
+    </section>
+    <div id="screen">
+      <h1>What brings you here?</h1>
+      <p>Use the email link below to get in touch.</p>
+    </div>
+  </div>
+  <label class="contact-consent" hidden><input type="checkbox" id="count-consent"> Share anonymous step counts</label>
+</main>
+<footer class="site"><div class="in"><div><b style="color:#fff">The Adam Redeemed Podcast</b> · hard questions about Jesus, answered straight</div><div><a href="https://www.youtube.com/@adamredeemed">YouTube</a> · <a href="https://podcasts.apple.com/us/podcast/the-adam-redeemed-podcast/id6816827876">Apple Podcasts</a> · <a href="https://open.spotify.com/show/4JdM2W9bufNKHPxe6eRJTx">Spotify</a> · <a href="https://www.instagram.com/adamredeemed">Instagram</a> · <a href="https://www.tiktok.com/@adamredeemed">TikTok</a> · <a href="https://www.threads.com/@adamredeemed">Threads</a> · <a href="https://x.com/adamredeemed">X</a></div><div><a href="mailto:hello@adamredeemed.com">hello@adamredeemed.com</a> · <a href="/privacy/">Privacy</a></div><div>Adam Redeemed · 16192 Coastal Highway, Lewes, DE 19958</div></div></footer>
+</body>
+</html>
