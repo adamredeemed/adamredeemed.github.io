@@ -54,7 +54,6 @@
 .contact-consent input { accent-color: var(--blue); }
 .contact-page footer a { display: inline-flex; align-items: center; min-height: 44px; }
 @media (max-width: 560px) {
-  .contact-page .nav a.bread-nav { display: none; }
   .contact-options { grid-template-columns: 1fr; gap: 8px; margin-top: 14px; }
   .contact-card { min-height: 60px; padding: 9px 12px; }
 }
@@ -70,6 +69,7 @@
     --chip: #e5edff; --ring: #294eab; --ok: #176342;
     background: radial-gradient(ellipse at 50% 0%, #d8e6ff, transparent 68%), var(--bg);
   }
+  .contact-page .member { --orange: #ff6a2b; }
   .contact-page .nav { background: #eff4fff0; }
   .contact-page .nav a.l, .contact-page .logo, .contact-page footer a:hover { color: var(--fg); }
   .contact-main a:not(.btn):hover { color: var(--fg); }

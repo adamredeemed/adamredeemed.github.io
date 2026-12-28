@@ -20,6 +20,15 @@
     }).catch(() => {});
   }
 
+  // Contact keeps its opt-in counter and never loads the signup popup.
+  const tapsOnly = document.currentScript.hasAttribute("data-taps-only");
+  document.addEventListener("click", event => {
+    const link = event.target.closest("[data-tap]");
+    if (!link || (tapsOnly && !document.querySelector("#count-consent")?.checked)) return;
+    count("tap-" + link.dataset.tap, "site");
+  });
+  if (tapsOnly) return;
+
   async function request(path, body, signal) {
     const options = body ? {
       method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body)
@@ -311,7 +320,9 @@
   }
   let seen = false;
   try { seen = Boolean(localStorage.getItem(storageKey)); } catch {}
-  if (!seen) {
+  // Never cover the membership offer: a member tap or link stops the automatic popup.
+  document.querySelectorAll('a[href$="#members"], [data-tap="member-checkout"]').forEach(link => link.addEventListener("click", stopPopup));
+  if (!seen && location.hash !== "#members") {
     timer = setTimeout(() => open("popup"), 6000);
     window.addEventListener("scroll", onScroll, { passive: true });
     onScroll();
